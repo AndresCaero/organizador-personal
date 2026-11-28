@@ -2,7 +2,7 @@
 
 App personal instalable en el celular (PWA) con agenda de actividades y recordatorios, tareas y hábitos, metas con pasos y finanzas personales en Bs y USD, reunidas en una pantalla "Hoy".
 
-**Estado:** planificado. Todavía no hay código; el plan está listo para la fase 1.
+**Estado:** archivado (solo lectura). Se cerró en la etapa de plan: tiene el PRD y las decisiones de arquitectura, pero no tiene código.
 
 ## Documentos
 
